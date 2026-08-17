@@ -1,0 +1,104 @@
+/* src/ContactForm.css */
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  /* Soft, cohesive slate-blue gradient background */
+  background: linear-gradient(135deg, #194f96 0%, #6491c9 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 2.5rem;
+
+  /* Brighter, more opaque glass effect for better text contrast */
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  /* Deep slate color for high readability */
+  color: #0f172a;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  /* Dark gray-blue for clear label visibility */
+  color: #334155;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 1rem;
+  /* Solid white with slight transparency */
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  font-size: 1rem;
+  /* Very dark text inside inputs when typing */
+  color: #0f172a;
+  transition: all 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  /* Dark enough to read, light enough to look like a placeholder */
+  color: #061b38;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.error-message {
+  /* Deep red for high contrast against the light background */
+  color: #b91c1c;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 1rem;
+  margin-top: 1rem;
+  /* Cohesive rich blue button */
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
+  transition: all 0.2s ease;
+}
+
+button[type="submit"]:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(37, 99, 235, 0.3);
+}
